@@ -1,0 +1,56 @@
+name: Build Xbox 360 XEX
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'src/**'
+      - 'assets/**'
+      - 'CMakeLists.txt'
+      - '.github/workflows/build.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential bison flex texinfo libgmp-dev libmpfr-dev libmpc-dev curl xz-utils patch python3 cmake ninja-build git
+      - name: Get Xbox 360 SDK
+        run: git clone --depth 1 https://github.com/xenosworks/xsdk.git "$HOME/xsdk"
+      - name: Build PowerPC toolchain
+        run: PREFIX="$HOME/xsdk-gcc" WORK="$HOME/xsdk-gcc-work" JOBS="$(nproc)" "$HOME/xsdk/tools/toolchain/build.sh"
+      - name: Build matching GLSL compiler
+        run: |
+          git clone --depth 1 --branch xenon https://github.com/xenosworks/glslang-xenon.git "$HOME/glslang-xenon"
+          cd "$HOME/glslang-xenon"
+          python3 update_glslang_sources.py
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DENABLE_OPT=ON -DSPIRV_SKIP_EXECUTABLES=ON -DGLSLANG_TESTS=OFF
+          cmake --build build --parallel "$(nproc)"
+          cp build/StandAlone/glslang "$HOME/xsdk-gcc/bin/"
+      - name: Build xsdk
+        run: |
+          cd "$HOME/xsdk"
+          make -j"$(nproc)" TOOLCHAIN="$HOME/xsdk-gcc/bin/powerpc-xsdk-elf-"
+      - name: Configure FNaF360
+        run: |
+          cmake -S . -B build -G Ninja \
+            -DCMAKE_TOOLCHAIN_FILE="$HOME/xsdk/cmake/xsdk.cmake" \
+            -DXSDK_TOOLCHAIN="$HOME/xsdk-gcc" \
+            -DCMAKE_BUILD_TYPE=Release
+      - name: Compile XEX
+        run: cmake --build build --parallel "$(nproc)"
+      - name: Upload XEX and logs
+        uses: actions/upload-artifact@v4
+        with:
+          name: fnaf360-xex-bootstrap
+          path: |
+            build/fnaf360.xex
+            build/fnaf360.elf
+          if-no-files-found: error
+          retention-days: 14
