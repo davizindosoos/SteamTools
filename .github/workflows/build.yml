@@ -24,7 +24,7 @@ jobs:
       - name: Get Xbox 360 SDK
         run: git clone --depth 1 https://github.com/xenosworks/xsdk.git "$HOME/xsdk"
       - name: Build PowerPC toolchain
-        run: PREFIX="$HOME/xsdk-gcc" WORK="$HOME/xsdk-gcc-work" JOBS="$(nproc)" "$HOME/xsdk/tools/toolchain/build.sh"
+        run: PREFIX="$HOME/xsdk-gcc" WORK="$HOME/xsdk-gcc-work" JOBS="$(nproc)" bash "$HOME/xsdk/tools/toolchain/build.sh"
       - name: Build matching GLSL compiler
         run: |
           git clone --depth 1 --branch xenon https://github.com/xenosworks/glslang-xenon.git "$HOME/glslang-xenon"
