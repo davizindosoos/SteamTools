@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.25)
+project(fnaf360 C)
+add_executable(fnaf360 src/main.c)
+set_target_properties(fnaf360 PROPERTIES C_STANDARD 17 C_EXTENSIONS ON)
+target_compile_options(fnaf360 PRIVATE -Wall -Wextra -Werror)
+xsdk_add_xex(fnaf360)
