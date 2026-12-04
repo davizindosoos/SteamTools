@@ -1,0 +1,1245 @@
+{
+  "count": 248,
+  "files": [
+    {
+      "path": "assets/romfs/ambience/office/ambience_mix.wav",
+      "size": 5292322,
+      "sha256": "97920ab965852bed9ac110d4063f21e7cd67a79754a2aaaf08959f8e4b40d860"
+    },
+    {
+      "path": "assets/romfs/ambience/office/call/call1.wav",
+      "size": 4555854,
+      "sha256": "72e7375e7e14842b281dfd8efa17cd9190523bcbc3d8437fb097a40c55baeb10"
+    },
+    {
+      "path": "assets/romfs/ambience/office/call/call2.wav",
+      "size": 2282574,
+      "sha256": "9f6670c0e9f5a475279009514d74633d81eefde39f01864edaced300e997e5a3"
+    },
+    {
+      "path": "assets/romfs/ambience/office/call/call3.wav",
+      "size": 1663054,
+      "sha256": "92c9e2017598404544aae5b4d23af0fe1d73a254399bf405df42093777339af4"
+    },
+    {
+      "path": "assets/romfs/ambience/office/call/call4.wav",
+      "size": 1435726,
+      "sha256": "f4876f4336dd92f79ad6e2c7aedf3ca3dcf485755a6ddd2b9503a223ad119c8f"
+    },
+    {
+      "path": "assets/romfs/ambience/office/call/call5.wav",
+      "size": 824910,
+      "sha256": "072f9d4dd389391f897ac77f962cd82d3db54c5a647dcfc527f304323282a22e"
+    },
+    {
+      "path": "assets/romfs/ambience/office/fan.wav",
+      "size": 423298,
+      "sha256": "268947519899b4c632ecc57f5244b92a6ab8d01773fe2b709e93a8fb69e3047f"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/icons/bonnie.png",
+      "size": 3581,
+      "sha256": "e85c2a52d262fc621e7d282c2c7179bd611c31d35eb3a94195d5b6bd9b26d3bd"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/icons/chika.png",
+      "size": 3554,
+      "sha256": "b65800d4bdc5490a97029624e464b61a1ccddae271ad4911e3e6bc41249f1d4b"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/icons/foxy.png",
+      "size": 2818,
+      "sha256": "a34627597389ffe7ff7ab9d2502c1bab3a743457e07cc774fda4506c71ec038d"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/icons/freddy.png",
+      "size": 3622,
+      "sha256": "c144af4c9e9c649a3244e634edc2911e805dce2b1b13b69558fa520822338c72"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/icons/reticle.png",
+      "size": 213,
+      "sha256": "24a36c395fe4fa577706d1826d38fc70b6e5407822154470fe049a07586ea75d"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/AI.png",
+      "size": 487,
+      "sha256": "c5724410a381fd2f6ef33c1da95c944b2262bfa47239e4df7932ca9ef4537661"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/L.png",
+      "size": 194,
+      "sha256": "35dbfa849386ace713d31bf5e01e913ff2f6cc9f2e94645f6b8e97d81f16038a"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/R.png",
+      "size": 324,
+      "sha256": "338bb96db7e1403a551ad0165b295c336841cfe035a7f07b7504441187bc3b69"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/bonnie.png",
+      "size": 531,
+      "sha256": "0f012b9355f90712704b7688c1b80ae6bfb6fad4b64f85860c556f5918f7b4df"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/chika.png",
+      "size": 372,
+      "sha256": "2da95259802d309516179ae714dbc76645b892e208ced39529e72443e6410da7"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/create.png",
+      "size": 792,
+      "sha256": "78ffe2371335ddc1362b143d67492a4152bb0bf2af6a5cf6ff237c21881caaa1"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/difficulty.png",
+      "size": 1703,
+      "sha256": "7a1e5d7d23f8d91baa98b2fc8c1599a0f046ec64c0ca55653009e4e9e8948292"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/exit.png",
+      "size": 580,
+      "sha256": "544e9b8626e21453875e794b7d594efd6ddecdfccd382ee659b735afc46c5b91"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/foxy.png",
+      "size": 491,
+      "sha256": "4fd41e2b4ae5725fe90cbc26d1f5ca4b27530267f21c053bfad7e63f3e29efcc"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/freddy.png",
+      "size": 414,
+      "sha256": "f2f32f5d34b69d452cb6c3e1b4ba48331618224e6eee16bdb2c470b2b6e2f45e"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/gold.png",
+      "size": 59343,
+      "sha256": "fb2b401b108aa70d9c58842a660b38f70f644f6ffad07cb69ce4f7f1988a4635"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/left.png",
+      "size": 162,
+      "sha256": "99a6f734c47f1cf0c6f0698f3f1b7af6ba1e71c27c58b2268d128e6901f453b6"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/right.png",
+      "size": 156,
+      "sha256": "550996f46f9f900358b20d5607f31c700018aded1092f1b73e0db1015a9ee6e1"
+    },
+    {
+      "path": "assets/romfs/gfx/customnight/ui/title.png",
+      "size": 758,
+      "sha256": "e98d9ebc24cc790fba4f2d7a70ea051758d437846e4767891dcc5513c6ebad92"
+    },
+    {
+      "path": "assets/romfs/gfx/ending/bad.png",
+      "size": 43210,
+      "sha256": "adc6fe2ba86cb698c57215b6d8ae765343e809fea1cb4b1439ae906858eb7f5b"
+    },
+    {
+      "path": "assets/romfs/gfx/ending/good.png",
+      "size": 49577,
+      "sha256": "b3cff23fd8e0bccb83d85b1b8a719ac182fdfca04c023d211db0d7e2f8b36fce"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/0-2.png",
+      "size": 416,
+      "sha256": "9139569c75418d904f4496033a74901fc3a108666b7cf81db8cf8c233eba068c"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/0.png",
+      "size": 385,
+      "sha256": "7021629d9ef7029c770ff14334da7e34eb4bcee3532ec6263ebc5e97ff2d2d69"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/1.png",
+      "size": 237,
+      "sha256": "ca53d34928d004b83f24f61dfd6288f7904a7c8baff54017f74af5f9bc783376"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/2.png",
+      "size": 298,
+      "sha256": "4ad96ae670e1e273f5851a55fbec1a1d804b2b9c9c35da4d7b4a4332b83fb7ae"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/3.png",
+      "size": 354,
+      "sha256": "39e8eabeeb9c14c10c09a902739c38c97716c1300524dd3df99154f4ad61bcaf"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/4.png",
+      "size": 295,
+      "sha256": "3761a317f8f5b0e364a17bc6bf04e21cac408f83cd751f278d96157783be1ba5"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/5.png",
+      "size": 317,
+      "sha256": "6d934503a9ad8d3ddb102b48354b6b33514cc776b62b0f91e2ad79934dc10db7"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/6.png",
+      "size": 389,
+      "sha256": "d5c1818aa0431a227a6c22d6510a9f6ed394f7be3fefd96b32b64c5f79f77299"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/7.png",
+      "size": 259,
+      "sha256": "1bda4ae9a0baa0b93d71fc56cbf9a0c6e403ed9e6ad3dbe9d10124783d44216e"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/8.png",
+      "size": 390,
+      "sha256": "3f6424fc5583f346fe4bb24771032025bbdb3ec6c210af4979364794344409ef"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/normal/9.png",
+      "size": 388,
+      "sha256": "76e18c8005e8b34c28a55ccbd1b16fb3a6a67e8feca2f9b537f6ec93152b5a8d"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/0.png",
+      "size": 189,
+      "sha256": "48b6bf4096c5c973c33558ba93eb92028a222639c6fe3fdaf6f4191e0b6a265b"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/1.png",
+      "size": 128,
+      "sha256": "ef8be7c879ebeb71b42477e6f71a058ff22ca936e8308d1eb035bf9b985c3669"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/2.png",
+      "size": 168,
+      "sha256": "a1afeffcb9aaedcec43d41984c851baf72e61eca7002e9828836678fd77be155"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/3.png",
+      "size": 164,
+      "sha256": "4985f8864add6ed8c1556c897f05de4d01cddbbd49b2d06fbb49d667b31b45af"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/4.png",
+      "size": 153,
+      "sha256": "b4abf64161288651b6ec43b7eb3ce77bf2e82384fc4552ccf62c8cec2d111c7f"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/5.png",
+      "size": 152,
+      "sha256": "a9ba2a03c0f91a7f71433fa7bada266a2c85b07f1ea0b0e26ae194cf0f2d9336"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/6.png",
+      "size": 155,
+      "sha256": "1ae7d4a59552d9a15a0387035458783af62adbe172ca0127fcd98e50f2bbda66"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/7.png",
+      "size": 144,
+      "sha256": "a9c86eeeb952459c3fb75b049f3231180c4eb5ea8b9a90e63e737b8130a43e64"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/8.png",
+      "size": 141,
+      "sha256": "376e3c71f27e6a346ffa0c097ec520344b9deccf5c2b53fa79faf91604bb5580"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/pixel/9.png",
+      "size": 136,
+      "sha256": "60f143b579828218b0228d9b655733f96d8f5b1b24954977043ba8d8d0e9424d"
+    },
+    {
+      "path": "assets/romfs/gfx/global/numbers/symbols/%.png",
+      "size": 153,
+      "sha256": "8a351e14ced195103515f4fdb21a6288dd9169bacc8c1516f4433d3b4858cb3e"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/0.png",
+      "size": 1656,
+      "sha256": "873ed04dd02bdf0b7961dcf67b87f59f772453e027fe938a1eb8d4d1cadccb75"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/0.png",
+      "size": 21369,
+      "sha256": "629c8abb34a0b749f41c4a60ce0d907e112d61231172f7ed644e572ff6f047be"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/1.png",
+      "size": 27261,
+      "sha256": "86cfbab3c1bb8d6f30e6fb899046904a775e1ff2f85bd2b5e815e06569409690"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/2.png",
+      "size": 24183,
+      "sha256": "f09bb577653716a74a4952659e19f4d364c958499eb587c87ab3f579a5c4b574"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/3.png",
+      "size": 25578,
+      "sha256": "0084ed8a4c70c486e520b3fe0e36b598ad3c99311f629308d34765cfd6738927"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/4.png",
+      "size": 27331,
+      "sha256": "24a4811ed67a56609d80d55681c4f3c0c888890a29dd0c527b76d343a4977f73"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/5.png",
+      "size": 27030,
+      "sha256": "25305082bd637af354caf08ea3acf6458f00d94c3572525e1c2295cfc81492f9"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/6.png",
+      "size": 24972,
+      "sha256": "edaaffa531970d30820fd78056dbc1cbf1fd8f4baec7f4977d70aded2f456089"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/7.png",
+      "size": 25232,
+      "sha256": "d509cb0513ab7eb717bcf79926a416285a8654ff59332e3715eaac7b821e2fc1"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/bonnie/8.png",
+      "size": 25443,
+      "sha256": "0477bcafe28997cabd1c612c8e8605972751661b14e3a81fbb2a0c7e3a140ff9"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/0.png",
+      "size": 25561,
+      "sha256": "10d8967a32bbad61b86196522defad12a8036b8ab230cc1042264190c320b940"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/1.png",
+      "size": 29359,
+      "sha256": "3e391ee4ebeb55786b693dcaad8efe68174f6c58832041c8da7e69b2b6b35945"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/2.png",
+      "size": 31189,
+      "sha256": "bcd8a3c7f5d874753e587748eb31dc99552eb5400f3a71ec7bec8af4e8bd9241"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/3.png",
+      "size": 38297,
+      "sha256": "ace9011ce160da3ca47ca91c1b7a0377baa30bdd876c74f17beb1c0def03f603"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/4.png",
+      "size": 41480,
+      "sha256": "a8898c2bfc2d527829e73e9d1aeb3ba7f3088872eba1cce7ad822c17827e5e93"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/5.png",
+      "size": 35191,
+      "sha256": "45f6a617a2dc9864d691c0d81f615dd2687f77cfb4255b4db65f8b46e49afa5a"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/6.png",
+      "size": 33623,
+      "sha256": "5b8806dfe1776f7761e5561a82ca8470f6d4b0471a20b009bbc1b5d98ddd3f1f"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/7.png",
+      "size": 30614,
+      "sha256": "adf15f3aba1e41198fd4a38b119e39d4b41328dfdd804f9763b6db5bd0af7283"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/chica/8.png",
+      "size": 37504,
+      "sha256": "1e3a3717b7711eb4823503f92c7eea9780ee2ca5d6e4ad2453202fa779abbd52"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/0.png",
+      "size": 34015,
+      "sha256": "86d4ac8cf7112fe5af6685a2b2f8db81dcf8d589fb016c6902bd724fd5adf567"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/1.png",
+      "size": 40845,
+      "sha256": "6a42bd9b5ad5a4e32c694d936b69a44fdb766db6090b37427a5888eb14348dc5"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/2.png",
+      "size": 41524,
+      "sha256": "7d3a71a8746a0c1907c936c96d71826e28f75bbb53a56e6de162c63fc7b54fe3"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/3.png",
+      "size": 41214,
+      "sha256": "ef2b0c55df665d56d9c3d515301c53e8e8f777683f3b0a79fccb8abb7677ec69"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/4.png",
+      "size": 41208,
+      "sha256": "1a57544838c41876d5d412883a11caf1f8dfb5a35880b3e1d22d35f775aa2e46"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/5.png",
+      "size": 40200,
+      "sha256": "e25550e50805ea3010382601ea3982f81314ba2af8813b8a1807370d151e8827"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/6.png",
+      "size": 39378,
+      "sha256": "b9505114ed0362432bc6a0cd8920c5aa786520a8e3d3eef7598689ecdd3fd660"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/7.png",
+      "size": 40441,
+      "sha256": "f8133ebde6c849671ba0ed6b28c421c69fd3d106fbba1e49b12f2e8beb9e0117"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/foxy/8.png",
+      "size": 40651,
+      "sha256": "463ea7af8415883730bc3128681de68e9b78f8a132c779739d93189bf8b186fc"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/0.png",
+      "size": 1525,
+      "sha256": "3ccfee28780da8aa3b63601ddc620116469f7dea0cef00d6730498ed39cd7c51"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/1.png",
+      "size": 10502,
+      "sha256": "f03e478b2dceb0af5cf1cf1ab1dcfb3b7e5a0de94c0cd1d35ab57d6994104dd6"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/2.png",
+      "size": 18041,
+      "sha256": "8c49597c881681570eaada0c86c1b10ea53d303d7844ccffe497ee6c508e2fa3"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/3.png",
+      "size": 20885,
+      "sha256": "245bbc1e8cdde87abf7a506a50056c9b75a0e722690833449ed90861a759c441"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/4.png",
+      "size": 18766,
+      "sha256": "1900a0a06af14452e78706cf67442df05d6051f3e41683c79b7f73f8635957de"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/5.png",
+      "size": 19600,
+      "sha256": "f9386b863484d298878efa632a7e53b4ec963f622208edb26f77a45637cfaeae"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/6.png",
+      "size": 22493,
+      "sha256": "5c780dc455f3ed6847ca2f3d80efdf2f65ff29832ccb5ca12bdfcf899caf4378"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/7.png",
+      "size": 22422,
+      "sha256": "c8675101e48291b6a674ddc5c1776f61c71d3caca0beec66250e1001825c923c"
+    },
+    {
+      "path": "assets/romfs/gfx/jumpscare/freddy/8.png",
+      "size": 16907,
+      "sha256": "315e0d0c6fafea079cffcd9fc8271b18710f40848e426ed1f97b8de1570f3d40"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/copyright.png",
+      "size": 1169,
+      "sha256": "c117fc43eb564b674531363a393213a3e481c6fb84f8fc4fa7202f5762e8b120"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/frame_1.png",
+      "size": 9936,
+      "sha256": "58b9478e96de62a158123632610c3dfa0b3c3b87d9d561712bf19fb103c8d955"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/frame_2.png",
+      "size": 12178,
+      "sha256": "f47b33b65fdea7206992903702f5a99e7e073fb66544cea5d75aa537fa890ce9"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/frame_3.png",
+      "size": 12120,
+      "sha256": "449ab21cd659a4f77c32e1a942dce8a10d0f663bba3243d72164a8a668d16432"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/frame_4.png",
+      "size": 8620,
+      "sha256": "bfa0a0f64f996eff9b2c68840d1674c613a9e898811899d96181998c6223aebc"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/logo.png",
+      "size": 2540,
+      "sha256": "79d5f0d06e87ceba06e4fc7a0cfd561b2e128cce9af13dd5b5bd47efe756e1b7"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/selection/6thNight.png",
+      "size": 674,
+      "sha256": "69581f25a61ed6a93d3628094eb9a609757d284d8ee9ff1c0a4ab1945c48eeec"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/selection/arrow.png",
+      "size": 285,
+      "sha256": "8a3021f48475b86bfc1c89be6c8c7d15cdc8d7f93e589ead0fa068a5d723dbb2"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/selection/continue.png",
+      "size": 643,
+      "sha256": "814d6753b288b2a17b6e3691258569e1c2b1a30a976ad7fdfc3479eca2809c3b"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/selection/customNight.png",
+      "size": 827,
+      "sha256": "19f439611d21789ab69d139a659012dd7b1d57054a3d34ba4d85065f777ce961"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/selection/newGame.png",
+      "size": 712,
+      "sha256": "ad625b334df6aa2ea8f042336881fa796694da524605d6d850c4802036f13fab"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/star.png",
+      "size": 513,
+      "sha256": "1e8bc2c8d26780fde19ecc094f10e4aafe77fcb91740ca3b6a1c8ee7eeebcb69"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/static/image1_480x272.png",
+      "size": 31456,
+      "sha256": "fd21c86b9421066d6c65df5c9a36e2e1b3cfe64152fb07a2663ff2d1260c7bc9"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/static/image2_480x272.png",
+      "size": 31058,
+      "sha256": "f6efc517f0b4d6c117c8a351d4d75fb9780260b743b5b27ab3fead78cc5e4994"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/static/image3_480x272.png",
+      "size": 28135,
+      "sha256": "18ec6c2ccbec5b2b4bb73371f1acaec6cedd1e24019d3633d3753e6330676875"
+    },
+    {
+      "path": "assets/romfs/gfx/menu/static/image4_480x272.png",
+      "size": 31304,
+      "sha256": "7fcf707dd50ff84b0516ab85a5ab6e7716948e4b16209c7eef1075ef63786609"
+    },
+    {
+      "path": "assets/romfs/gfx/newspaper/paper.png",
+      "size": 47266,
+      "sha256": "06f4474d6658e1308f7d97a032125cc17a58676cb219807100b79aa309157455"
+    },
+    {
+      "path": "assets/romfs/gfx/nightinfo/clock.png",
+      "size": 670,
+      "sha256": "335a50fee46c4cdf739dff8ce372ca5b79c82e96a52e3239bd177c1e8e7c847a"
+    },
+    {
+      "path": "assets/romfs/gfx/nightinfo/info.png",
+      "size": 687,
+      "sha256": "d0cfe31d9178380181830d2c3e5520962893fd8d4c9e42510296da3c6b2ed238"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/left/left_0.png",
+      "size": 1160,
+      "sha256": "5384398e429f1b4f63201b2460dc270793c91de6c114b54e776dfd6f2a98a22d"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/left/left_1.png",
+      "size": 1152,
+      "sha256": "4a56b46938720c16e4b38904667d952b1d7628673d1b31970b489d9a2c9d29a1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/left/left_2.png",
+      "size": 1238,
+      "sha256": "52ccdb2e4c9df1a0ab40d9bcbe47ec70d86f2af315d6e0f95d7ea0543375ab32"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/left/left_3.png",
+      "size": 1294,
+      "sha256": "9f7ff201d0923a610211bc3dcf0b2cefa9a04f7d767e4b22a0200fdcc2ace7b0"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/right/right_0.png",
+      "size": 1081,
+      "sha256": "9e3ac58d2e74a05c31707797d1467a37de92dda3e9c914c0c34dc54087727da3"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/right/right_1.png",
+      "size": 1118,
+      "sha256": "a9d724a2e98aabec9d651480f031107b1eb68815f07d365a21276c9632cb0447"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/right/right_2.png",
+      "size": 1250,
+      "sha256": "f8ab3f4fda2371aba7206136a8eb77a5f232409107284ebfb34ea620e6926dec"
+    },
+    {
+      "path": "assets/romfs/gfx/office/buttons/right/right_3.png",
+      "size": 1342,
+      "sha256": "62db4c42cef743f731631105b27e064de3fcdfac07cd841a99f703b2a90994aa"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc/flip_4.png",
+      "size": 3709,
+      "sha256": "fb7b6a1de7064dcdd579105a05a52b3df60071640b0009ece88435b7dbacd238"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_0.png",
+      "size": 1471,
+      "sha256": "7c34464dd5deb74196d2cf1a582703860ddeb5bcead1481b44d841ccc02c74b4"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_1.png",
+      "size": 2246,
+      "sha256": "b3969e9cb49e53ba00026af344fd680fd6eeb5bd4ad4e952a70417ddfbb06789"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_10.png",
+      "size": 2405,
+      "sha256": "36f3aef9580d387089f2a0996d11bfc6ce7a35b74b7496df1dac9e14b2791a4a"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_2.png",
+      "size": 3036,
+      "sha256": "6c6e9751dbc9db930d889752767034f2f5ab990b1f73ab0af8a592a25d231003"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_3.png",
+      "size": 3790,
+      "sha256": "b6d4a913a0929fc7c309619794bbd5bb8cd7c7574e814ac3937bee75f147ac5e"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_4.png",
+      "size": 5644,
+      "sha256": "70f937c50ea3825f2b9cacd76db26e7eabb3c16248a2f97d1da36c757df03cc7"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_5.png",
+      "size": 6650,
+      "sha256": "4555521e7ae55bab397b304038e952b432e65c051a1fcb1238b36efbeb0b1da0"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_6.png",
+      "size": 8887,
+      "sha256": "943b9f9bc57c98f51c79906e42b95e1f8e802ea51a77548650d085876e051fe3"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_7.png",
+      "size": 11792,
+      "sha256": "9168e79e1943e0b155a2721559c5a81276ad198f90283b160f38a067bde95a95"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_8.png",
+      "size": 10977,
+      "sha256": "c3fb55b2ec73ff43e8600903ddc23e7ff2176f9e4a1bad4586d85919cd7c5d0d"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/bacc-2/flip_9.png",
+      "size": 3917,
+      "sha256": "feb1918f745cb5474201c3273ad6e24b7a024138deeda7333760c877dd7ac334"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/flip_0.png",
+      "size": 1134,
+      "sha256": "6c84f9cdc1c19db5b7e555168e0b96f06284ed77c507d99832151d6b1d630893"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/flip_1.png",
+      "size": 3185,
+      "sha256": "e24d73b19fa7acd0acd279b86205866d65c42ba1f124a4243c750157ade0593e"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/flip_2.png",
+      "size": 6228,
+      "sha256": "fd6763818129979176e9fa0f21c8b92804fa5dd69859969088ee72c696c27bb6"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animation/flip_3.png",
+      "size": 10587,
+      "sha256": "a6e9c1a60bcde2af41205a9b836424d2b7b40f27808ca8d32e320c10e8275ab6"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1a/cam1a-empty.png",
+      "size": 5877,
+      "sha256": "acde9fffdce98940914c1dd5ba4bce56e53e9500e1934e4dcc767fe0077f0b58"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1a/cam1a-freddy&bonnie.png",
+      "size": 15449,
+      "sha256": "9a8edf7f69721626a384e45bc2479c488e0b62d0e1fa083bc4a0966594ccdbcb"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1a/cam1a-freddy&chica.png",
+      "size": 20685,
+      "sha256": "3970362c9cd6e630c8aebb8d29860cedfb2fb8e3ef08c6a7bb7d2f267db1d187"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1a/cam1a-freddy.png",
+      "size": 12310,
+      "sha256": "0660d59aa091bfd4fccdff1f554e26c16846e9106d18f94855c8d7dbaa6c80bd"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1a/cam1a-freddyStare.png",
+      "size": 17172,
+      "sha256": "df0e7d566419b373bd5dbbe9820ce8000816493fd33ce31f0ee7ed94b0263f80"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1b/cam1b-bonnie.png",
+      "size": 27416,
+      "sha256": "ff2d4d3ca3e31a76fe55932c2461bde1bd7af697c5d4c5abf96c0a0e480e9439"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1b/cam1b-bonnieclose.png",
+      "size": 23226,
+      "sha256": "161e9010db7fe742e380042d0a3d7a5a54f8ae6f599d3f6813fa4bd61d99b97c"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1b/cam1b-chica.png",
+      "size": 27106,
+      "sha256": "4c4b25447c71b46efa080ffb3cc2e60890edb4fd742f565e2e6be04dba5380c1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1b/cam1b-chicaclose.png",
+      "size": 20782,
+      "sha256": "9502c6fac4600f4aedd3eeafcc9d9ff4a2dadc8080e3164f6c287b806e394935"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1b/cam1b-freddy.png",
+      "size": 26892,
+      "sha256": "9f20ccc0e7af9fb21f1ed55ce53c9a5a6992855726fef4ff45ef4c282ba1c03a"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1c/cam1c-foxy1.png",
+      "size": 38485,
+      "sha256": "4971dc1bafe310d0919c3c66b19ee80deeba89fc14fc1b5346772d7dd9176366"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1c/cam1c-foxy2.png",
+      "size": 25205,
+      "sha256": "21dc8df83ea9146ef76e2fb237e3ba4e53431532fadcedf4a5b97b154fdeda2d"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam1c/cam1c-foxy3.png",
+      "size": 22077,
+      "sha256": "80efb17aff6c3ea82edefecbd3e59767dfeb5fc2261f8b369fb2ad43b4c730ee"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam2a/cam2a-bonnie.png",
+      "size": 33926,
+      "sha256": "4e00f40130f73e3d15aba392129ddb88eb624190c2dbc02db2735ff2df9d40bb"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam2b/cam2b-bonnie.png",
+      "size": 24801,
+      "sha256": "b232e92568cb57434bd1d511751ec9342ae08666739527a8e30ed6c6a17317b9"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam3/cam3-bonnie.png",
+      "size": 31051,
+      "sha256": "98b19df1b36f6d5809fd4d7d8ea0066f6fd41eb183c18c984a9d4dfdc1f80ba2"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam4a/cam4a-chica.png",
+      "size": 34184,
+      "sha256": "7d0d36cdf175d32d343c532732e6fbc02230b6c61917f13241baee357595e7e9"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam4a/cam4a-chicaclose.png",
+      "size": 40247,
+      "sha256": "21e9c3e32d0c3dcb8046bab1327a89b134ec57d7dea32c67727d61cf6b1bf7a0"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam4a/cam4a-freddy.png",
+      "size": 30774,
+      "sha256": "7c3a6cdd681222a4e17e6e19ca314105e8e64b9c84ba801265a86d4602ccedb5"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam4b/cam4b-chica.png",
+      "size": 25805,
+      "sha256": "30c794502e92c28441eac98598a59dbe4bf52e15e545b7e1cd4b0bd9e1eb12ab"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam4b/cam4b-freddy.png",
+      "size": 14285,
+      "sha256": "e428c03aec491e9c6452f245c2396c2f9a17df912066c15c6614c6a1ed369bb1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam5/cam5-bonnie.png",
+      "size": 22441,
+      "sha256": "7ff16c1fca68f6659346508581ee08eb9a1e97a6ab7986267814ed3331ba78f1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam5/cam5-bonnieclose.png",
+      "size": 30535,
+      "sha256": "dfbbcb46e16c1a486c0c1728e047eca87b3dfd693fdc018c6c825e337a4d3dd6"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam7/cam7-chica.png",
+      "size": 30264,
+      "sha256": "5052194f8c981118eb9d43d40b511ae6a0f4d66980279965f814976b462b25d4"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam7/cam7-chicaclose.png",
+      "size": 30338,
+      "sha256": "191b5de0fcb274a2819a8487145411fd1c5ed2457f3e513ae563d4ca8dc322e2"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/animatronic/cam7/cam7-freddy.png",
+      "size": 27374,
+      "sha256": "da7fdbb6f0c7f530b6cbe158e80392e3c9d03a80fafeb93341012f9dfa8695eb"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam1a.png",
+      "size": 192,
+      "sha256": "056044f3093ee0da52a08feec097e11c97ab95cac20d6d58815a71f32509e208"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam1b.png",
+      "size": 194,
+      "sha256": "ea3d6df166c1abdc9b4c72a2084fc0a4b05c542e25dbb9d6f0fd4ca938e89411"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam1c.png",
+      "size": 193,
+      "sha256": "807b3e425d76668706b22934cd0675a134ebc98df8adb7584443342300ac967a"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam2a.png",
+      "size": 201,
+      "sha256": "01b39fb7f8ffaaf8c2b438107b4bd26eb67b9c412be03bf57c77487e29dcb2b8"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam2b.png",
+      "size": 201,
+      "sha256": "e85ecf9c78369a86ebc6a27092577906ed2cba625c4bc866b3562f18fe1fae6e"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam3.png",
+      "size": 195,
+      "sha256": "98bb36661570f0f63f39aaf9cf8c4110ba11375df8736ee774a687c4a6ed5e67"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam4a.png",
+      "size": 197,
+      "sha256": "40b64fd1689da581e44643ef4db38ff991b3c9f8beb4a9a4d61df371a5eb4d41"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam4b.png",
+      "size": 191,
+      "sha256": "6fad3a3e4ebc4b576b814201c734b6c680c0a61a59829600a6adda55eb1bc562"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam5.png",
+      "size": 192,
+      "sha256": "5845e9f022d6dbb8b3c19e18ecd7c3b0a13811cefd2b6853d1a7557ac6445233"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam6.png",
+      "size": 193,
+      "sha256": "cc2f624efb9369c1b7b3ab27215a5aa1e6bcf14ba95df0724bba77990ae8cf6c"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/cam7.png",
+      "size": 191,
+      "sha256": "88b47301bdef3e46a1bb6573b62188ddd69ff65fa8f60b7f88901edd7387f6f1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/buttons/reticle.png",
+      "size": 108,
+      "sha256": "27058c69fed5c69d5631e7cbdeccae9facfb011518f29531850a4d77bfb08c29"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam1a.png",
+      "size": 27119,
+      "sha256": "65093ff32b9244534773bd2ed292505b9925f10d3c5c71b5ce3cdd5f7cea3165"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam1b.png",
+      "size": 17249,
+      "sha256": "87661a533fbf2a73de3739e2fbc89baec8233978157a66dcc7b2561619dae415"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam1c.png",
+      "size": 26514,
+      "sha256": "0d56d565a6c1fb455b057f714ee3132fa2582e6ef4b2cdef6f95063fcd507221"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam2a.png",
+      "size": 20626,
+      "sha256": "2c294f9b5aa2700a8f5e999aa5b7dfc4f60ca98361927c599492fa80d6255727"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam2b.png",
+      "size": 23183,
+      "sha256": "e491a5d7d992467ef333d4b68442f81b70fbee2057428b902f7d3de010c1d4a8"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam3.png",
+      "size": 23303,
+      "sha256": "6d2a3d40fbe2f9e454bab0bcc0d376a9d63e191e8274afbb052c652787abbf29"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam4a.png",
+      "size": 21271,
+      "sha256": "ef9d01e0f13ed1815a03519cc88ffe2d2528722ad63530d6acbc4061a53d0a62"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam4b.png",
+      "size": 20255,
+      "sha256": "beb79932b1d80a9872d2ebc95ab8f62f8ec041db8ebac7ed6353f8ea52deece1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam5.png",
+      "size": 17372,
+      "sha256": "0cb9731e6b8fefb9053e9971e2d1d82e50d0762b140405c74d047d3be1555069"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam6.png",
+      "size": 7121,
+      "sha256": "4d84dcadb0b5cfbdb4f665b56d4ab996826241ebdd4c323a482a3fdec10d8d80"
+    },
+    {
+      "path": "assets/romfs/gfx/office/camera/main/cam7.png",
+      "size": 20820,
+      "sha256": "009d3aa3bdb09ed935ae9928d86905258fd09fedb937cd0c56630db672b7f559"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/left-bonnie/office_1.png",
+      "size": 25121,
+      "sha256": "956d7204282936d7162f61a0e04c3faa5544fb248e3522b84d2e78dfc0ac6f7a"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/left-bonnie/office_2.png",
+      "size": 2544,
+      "sha256": "7be1689b9d3c8e7edefd076063b8c42ea1ec0c8aef77d01043a77b0c2512cd31"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/left-empty/office_1.png",
+      "size": 23522,
+      "sha256": "cb45cf55ffb52dd954131e23abc47d80f46384bc8fa6259655b8e54f038d96eb"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/left-empty/office_2.png",
+      "size": 6072,
+      "sha256": "3430394a94624021d51dd981957a0df69623482cdc5d506e9169eb1c5a1b48aa"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/nothing/office_1.png",
+      "size": 23182,
+      "sha256": "7088e78cacb436336d422db710c439563e721f1ac0e8060bb4994341ffc69b6e"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/nothing/office_2.png",
+      "size": 2835,
+      "sha256": "5bbec8a3baa7cdcf68c650484903abc17272df31a9f1d33f4e3b0296e622de95"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/right-chika/office_1.png",
+      "size": 23230,
+      "sha256": "0d41b64953ebd6b27a2b965d7cb2dc3fb59ecaa8c7abd8a8ed6e850f2687d520"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/right-chika/office_2.png",
+      "size": 5696,
+      "sha256": "76d531fe182828ee886a60573baa5cee4954c14393b72bc96eb1817825d5123f"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/right-empty/office_1.png",
+      "size": 27955,
+      "sha256": "3a8b80f077e7d091355f22f675f2900b7df1126286aa1753194473b8a9daae7d"
+    },
+    {
+      "path": "assets/romfs/gfx/office/chuncks/right-empty/office_2.png",
+      "size": 2373,
+      "sha256": "f386ed79afe1a6f17038feb056317f683ab1de90ada90af2ff02e8be3b622528"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/left/door_1.png",
+      "size": 633,
+      "sha256": "7412c34e3abf2a3f2c33270bf95cbb59855e2398b37e87e9b7424ad271c8afd5"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/left/door_2.png",
+      "size": 1451,
+      "sha256": "899082299fe6d2b08cf2fd911f15fbee25aeb3b243784a878b90dbc42ff69a1b"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/left/door_3.png",
+      "size": 1840,
+      "sha256": "5a3c74df67f70915fe5d3defc3efaa81f0e45bd1578deedc7ee30a6548132153"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/left/door_4.png",
+      "size": 2641,
+      "sha256": "6a61d733a36e983804827990eaeb9f23928a5a159e6049e12916353ce68067e1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/left/door_5.png",
+      "size": 3202,
+      "sha256": "09323848d134245c06558d9df7a54f180f0e72c4df1f8a091f462c5502ad8a70"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/left/door_6.png",
+      "size": 3801,
+      "sha256": "35fb3777762bb9347aecf68a4faefdefeb3fcf0000dab030b603add5d647f079"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/left/door_7.png",
+      "size": 3733,
+      "sha256": "d2aaf746a5455de2b37b7e125630e6e4e786319cf0f6f421f1ff8849ab09c331"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/right/door_1.png",
+      "size": 872,
+      "sha256": "487fbf9d4bbddd4330a8bfd708cdacd0a33fe14b8296bb9f7d721384006301b2"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/right/door_2.png",
+      "size": 1469,
+      "sha256": "98b6c0a041e48f7a24cbcb915809c1f28afb1e92aad3a12adcdc0b4cd06b6d11"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/right/door_3.png",
+      "size": 2123,
+      "sha256": "1ad51c6f33a4d95775adc59550a39655b294acc96e08a171c6a54d5b0307ac80"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/right/door_4.png",
+      "size": 2410,
+      "sha256": "a46b60429be48223a293f4d8a96490a23aaf990d63f8bc03e3e84e9e6664eb9b"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/right/door_5.png",
+      "size": 2425,
+      "sha256": "2aeee4859b2e1a82e770624e35f6f92afe45e9d62bd2f24bed90da2169d71103"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/right/door_6.png",
+      "size": 3064,
+      "sha256": "c17d21154ad64d1a85247d96968a6df4a71a8d5c044c672d0b94d5b19e96b1df"
+    },
+    {
+      "path": "assets/romfs/gfx/office/doors/right/door_7.png",
+      "size": 3502,
+      "sha256": "6665fd65bf4c5944b349ed096a2c6579bb209dd5ec78e0f132c7152c97b4fd27"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/AM.png",
+      "size": 298,
+      "sha256": "cc8982f02537fa13a0f1b4b343c2759192068e1f431554813656aefa60a4c4b5"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/Night.png",
+      "size": 452,
+      "sha256": "a9fe45f11c7d80465c0b5428c9982b5bb1368d49fad59bdb2e8ecae7aee8f1ef"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/bar_1.png",
+      "size": 130,
+      "sha256": "372adb20965fa2e86c280f38778d26f5e0807b663778153d1dd46c5dde6d4605"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/bar_2.png",
+      "size": 149,
+      "sha256": "ff1373a59ccc56a6d75fb173726b970470a6bd7d9f3dbd6ae38e0f3721f9e012"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/bar_3.png",
+      "size": 214,
+      "sha256": "98e1c8b8bbfea9f06b2faf5d47b229ea272573fa0b6cff07d3f9482ff8813014"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/bar_4.png",
+      "size": 248,
+      "sha256": "0a605d6ebd32cd6c11eea7d1f2b6fe9257611a797c63d8fbc217dee35f8d7c59"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/bar_5.png",
+      "size": 260,
+      "sha256": "1737bd8cd05669fd6f51e6e2f82ae8d383d9908d8a5a7611bdd3efd347ee425c"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/Backstage.png",
+      "size": 332,
+      "sha256": "65823a7793e15e6f8e8b1c98e1c1542edce04feba93f9c5f5c78a5df3f11d4e3"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/Closet.png",
+      "size": 252,
+      "sha256": "466e7b856f7646d991aa2b5be104b8ca218599e777035d58e87182fae7a1beb5"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/DiningArea.png",
+      "size": 316,
+      "sha256": "806122bbf15afded4502340c8fac6c1fcc4d6c0898ad369d5167797685f22dc1"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/E-Hall-corner.png",
+      "size": 333,
+      "sha256": "bb041aca988bab83abbb13dc974483c5cb8265aa0d216f3ec264aa99994490cd"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/E-Hall.png",
+      "size": 241,
+      "sha256": "530ce72fd0321e3237502fb7aaa544e8bab261485e98da30708d47ad4807f0ff"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/Kitchen.png",
+      "size": 303,
+      "sha256": "630197ddbcbf38f0283f179295b15f15a5c9e9a395cab39ac5fb462894594816"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/PirateCove.png",
+      "size": 315,
+      "sha256": "0e7fc322ce37de3ffb63cfe9475c6ab1cb78084d7c9544242c82393a3d0e8c74"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/Restrooms.png",
+      "size": 317,
+      "sha256": "38d1fcb97180dd30d13e7f4ab145413df2c531392627cd10c3c991cea4bea93d"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/ShowStage.png",
+      "size": 332,
+      "sha256": "b36e064a1297061e8c28015a1e56837556f4e976eaf12bd915c37975d5eae16e"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/W-Hall-corner.png",
+      "size": 338,
+      "sha256": "1df0e95ece6d1fcdcbb34de4ada268668a1c155071dfb95b90dad8b3381f7ee7"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/cam-names/W-Hall.png",
+      "size": 231,
+      "sha256": "25cd1a4adf8cb9f8b9fcf82ed1996b0bf712a9ce84fe9513436fea3e24cac3fd"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/camera-map.png",
+      "size": 1259,
+      "sha256": "339a1c9cc3a98a42b2b034411a6613b0e21e02f4a054f4eb222ce94979b719a5"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/camera_border.png",
+      "size": 427,
+      "sha256": "8b92ca451f7807252214f79d1a166bdd9a77a12642be96234d787e67fa789cb5"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/powerLeft.png",
+      "size": 454,
+      "sha256": "632ec947fae131c12c5c52ce863a8c0ac2cd5505ede5f39221589ae2c923a67a"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/recording.png",
+      "size": 277,
+      "sha256": "bc12d24d1f5934bcf8e6fa1ed8f9aa51fa68a94347556ce82849f6dd10e64b68"
+    },
+    {
+      "path": "assets/romfs/gfx/office/ui/usage.png",
+      "size": 434,
+      "sha256": "83cb5095d959a17609268e09ed7943339b2c2d4f1a09af6bb025bcdc26eddba1"
+    },
+    {
+      "path": "assets/romfs/gfx/powerout/freddy1.png",
+      "size": 21059,
+      "sha256": "30f1fe9e7da0b914ee861dbddac838baffae275c3d0614770364b1af7da81044"
+    },
+    {
+      "path": "assets/romfs/gfx/powerout/freddy2.png",
+      "size": 24410,
+      "sha256": "04cdf1d9a275e9d59bafd6af41b6fa064fecd0f386f019554ef7417062474b7e"
+    },
+    {
+      "path": "assets/romfs/gfx/sixam/layer.png",
+      "size": 1212,
+      "sha256": "0f86422afbe317cc633afa86f42180f9afcc094175903c6515b44bdd3417e6d5"
+    },
+    {
+      "path": "assets/romfs/gfx/sixam/unused.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/romfs/music/ending/music.wav",
+      "size": 2718456,
+      "sha256": "009e5ee4163488a324172ec85373f168434bd2296386dc91084cdbf23946fa13"
+    },
+    {
+      "path": "assets/romfs/music/menu/music.wav",
+      "size": 5499374,
+      "sha256": "007201cbf9781248c74af90ea1e48723a010a3c2918c322aa73f3424cf4f845d"
+    },
+    {
+      "path": "assets/romfs/sfx/jumpscare/dead.wav",
+      "size": 477904,
+      "sha256": "1f7bfb8010cf2f71fe7d7d9d011a42d08ff99c841eea91140de86ccffb96a6c8"
+    },
+    {
+      "path": "assets/romfs/sfx/jumpscare/jumpscare.wav",
+      "size": 115360,
+      "sha256": "86f012335f68806c6dec4b8273f892b28179078283e13bd075e9edde6fa87a61"
+    },
+    {
+      "path": "assets/romfs/sfx/jumpscare/jumpscare2.wav",
+      "size": 698932,
+      "sha256": "8df66aec4130242c8b94e74cca102f55c2332d481c4e4cfb98e086dacf12b302"
+    },
+    {
+      "path": "assets/romfs/sfx/office/buzz.wav",
+      "size": 381114,
+      "sha256": "252645395916b4b0623a319805f8b3ad444863321a57090dc63dff4c51bf3257"
+    },
+    {
+      "path": "assets/romfs/sfx/office/closeCam.wav",
+      "size": 35730,
+      "sha256": "221665c76d3100bd3b14186a78170a210bf424964dfde9856b3c8bcec84c95be"
+    },
+    {
+      "path": "assets/romfs/sfx/office/door.wav",
+      "size": 99858,
+      "sha256": "9b30b2909b5ad4f4dcf6eda8f43ac570755c7e42c235ff8a63b00b6a83a31d1b"
+    },
+    {
+      "path": "assets/romfs/sfx/office/kitchen.wav",
+      "size": 337788,
+      "sha256": "2f7d82c30e1296137d9a267e8632fcd08106167a1add49103ec338af168a1b2b"
+    },
+    {
+      "path": "assets/romfs/sfx/office/knock.wav",
+      "size": 146780,
+      "sha256": "ba285c6b454d8ca12425780def1216d3b2b6e15d127bbd16dcf85fd9ea449553"
+    },
+    {
+      "path": "assets/romfs/sfx/office/laugh.wav",
+      "size": 246612,
+      "sha256": "18be091e1fc28b4949c0af44683fedab860526613b2256c2c8224683b4e4221c"
+    },
+    {
+      "path": "assets/romfs/sfx/office/move.wav",
+      "size": 178922,
+      "sha256": "ede64071b7475291a05f05d863bf1aff6d90850359d088a733521aea2bc3bf75"
+    },
+    {
+      "path": "assets/romfs/sfx/office/openCam.wav",
+      "size": 223066,
+      "sha256": "2adb32fd22927bd3cd656c25cc8a5a2e0f7156ead9a11ba226e3ed9aec910847"
+    },
+    {
+      "path": "assets/romfs/sfx/office/run.wav",
+      "size": 113672,
+      "sha256": "c2c9baa69e9c96420d2de34a48aed602101b8ebe3e467919e1fd4f1c66d0776f"
+    },
+    {
+      "path": "assets/romfs/sfx/office/scare.wav",
+      "size": 749612,
+      "sha256": "d7803ff4e11ff7502b24b64d5da788d77c2a606ba45ed2f2bfc973605edf566c"
+    },
+    {
+      "path": "assets/romfs/sfx/office/switch.wav",
+      "size": 9092,
+      "sha256": "2837314fb933ac4bb31f3c4ef4179d0fff3bebc2da844188221672b737186d93"
+    },
+    {
+      "path": "assets/romfs/sfx/office/walk.wav",
+      "size": 689772,
+      "sha256": "fcef55879c951e2b836626fb66057d462fa00afcd5e9869ca370af8cec59a668"
+    },
+    {
+      "path": "assets/romfs/sfx/sixam/chimes.wav",
+      "size": 759230,
+      "sha256": "c42aebe7676cde4f1ca8f522c9dbc2c7d2a4a7dc0b3746ba882f347f29fe8068"
+    }
+  ]
+}
